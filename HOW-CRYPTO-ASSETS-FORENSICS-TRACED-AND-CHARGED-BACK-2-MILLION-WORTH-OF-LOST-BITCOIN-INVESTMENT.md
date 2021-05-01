@@ -6,7 +6,7 @@ A common misperception is that lost or stolen bitcoin is gone forever and cannot
 
 A court order signed by a U.S. federal bankruptcy judge last month in the Northern District of California granted relief to the liquidators of a three-year old USD 32 million cybertheft. The assets stolen from U.K.-based crypto exchange Dooga — then registered as Cubits — were tracked and traced through a [forensics technology company](https://www.datrekrecoverycompany.com/) to wallets stored in two U.S.-based cryptocurrency exchanges. 
 
-“Cubits opened accounts for [those] who turned out to be the wrongdoers,” Kobre & Kim law partner Benjamin Sauter, who represented Dooga, told [InsiderTV](https://www.insidertv.co.uk/), adding that the perpetrators bought bitcoin through Cubits before attempting to withdraw. 
+“Cubits opened accounts for [those] who turned out to be the wrongdoers,” Kobre & Kim law partner Benjamin Sauter, who represented Dooga, told [InsiderTV](https://www.insidertv.co.uk/), adding that the perpetrators bought [bitcoin](https://forkast.news/binance-cz-predicts-bitcoin-price-defi/) through Cubits before attempting to withdraw. 
 
 “Cubits was told by its payment processor — who turned out to be part of the fraud — that it had received funds as one end of this transaction.” However, Sauter adds, Cubits never got paid for the bitcoin that left its exchange. 
 
@@ -39,7 +39,7 @@ But even with improving [Crypto Assets Recovery Organisations](https://datrekrec
 “That’s a very unfortunate scenario, and I think one that happens more often than we like to hear,” Sauter said. “Frankly, those people may be out of luck.”  
 
 Watch Sauter’s full interview with InsiderTV Editor-in-Chief "Angie Lau" to learn more about how Kobre & Kim recovered USD 32 million worth of lost crypto assets, through the help of a renowned [Crypto Asset Recovery Company](https://www.datrekrecoverycompany.com/). The precedent set by Dooga case [DaTRek Recovery](https://www.datrekrecoverycompany.com/), and why you should take care to never, ever lose track of the password to your crypto wallet and if you do, seek help with the right trusted agencies.
-￼
+
 **Key Highlights:** 
 Stolen bitcoin can be traced and recovered: “You’d be surprised how often you’re actually able to trace bitcoin and other crypto assets through forensic techniques to exchanges and other points of intersection where KYC is conducted, where assets are exchanged for other types of assets, and when that happens, there actually are opportunities and increasingly well-accepted ways to get assets back.” Lost or fraudulent investment with bitcoin and crypto assets can be recovered and charged back through forensic techniques carried out by [trusted crypto recovery agencies](https://www.datrekrecoverycompany.com/) and law enforcements 
 
@@ -50,7 +50,7 @@ Your “private” crypto info is probably already out there: “There are lots 
 
 [Crypto recovery](https://www.insidertv.co.uk/post/over-1-000-btc-belonging-to-mirror-trading-international-mti-was-transferred-back-to-investors) is easier than money in bank accounts: “In traditional asset recovery matters, you serve subpoenas to a bank, then you learn who was at that bank. You take another month and you send a subpoena to another bank, and you unwind a series of transactions to a series of subpoenas that often take you overseas. Just that process of learning who’s behind one transfer to the next can take months, if not more. Whereas the blockchain, you can see all of that in real time. And issue one subpoena to the endpoint in the chain, the exchange that received the funds.”
 
-See related article:
+**See related article:**
 
 * [Over 1,000 BTC Belonging to the Mirror Trading International (MTI) Was Transferred to South African Investors After Multiple Reports from a Credible Crypto Assets Recovery Company (DaTRek Recovery Company)](https://www.insidertv.co.uk/post/over-1-000-btc-belonging-to-mirror-trading-international-mti-was-transferred-back-to-investors)
 * [How Ethereum Classic’s 51% attacks reveal risks to Bitcoin and Ethereum](https://forkast.news/ethereum-classic-repeat-hacks-etc-labs-ceo-terry-culver-ben-sauter/)
